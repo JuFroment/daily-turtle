@@ -1,3 +1,9 @@
+## [1.2.1](https://github.com/JuFroment/daily-turtle/compare/v1.2.0...v1.2.1) (2027-01-01)
+
+### Bug Fixes
+
+- bump release job to Node 26 for semantic-release 26 compatibility ([#177](https://github.com/JuFroment/daily-turtle/issues/177)) ([b1b7457](https://github.com/JuFroment/daily-turtle/commit/b1b7457ff5c33e69fcfbfbe0bee3f631c39dafee))
+
 # [1.2.0](https://github.com/JuFroment/daily-turtle/compare/v1.1.1...v1.2.0) (2026-09-22)
 
 ### Features
