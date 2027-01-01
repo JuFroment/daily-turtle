@@ -1,3 +1,9 @@
+# [1.3.0](https://github.com/JuFroment/daily-turtle/compare/v1.2.1...v1.3.0) (2027-01-01)
+
+### Features
+
+- add a settings dialog with module toggles ([#171](https://github.com/JuFroment/daily-turtle/issues/171)) ([#178](https://github.com/JuFroment/daily-turtle/issues/178)) ([59b8d0b](https://github.com/JuFroment/daily-turtle/commit/59b8d0bed1f55f879cb0691cbe52e67e7bd4f972))
+
 ## [1.2.1](https://github.com/JuFroment/daily-turtle/compare/v1.2.0...v1.2.1) (2027-01-01)
 
 ### Bug Fixes
