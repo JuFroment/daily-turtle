@@ -1,6 +1,6 @@
 {
   "name": "daily-turtle",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "A personal RPG-inspired habit tracker built as a Progressive Web App.",
   "main": "sw.js",
   "directories": {

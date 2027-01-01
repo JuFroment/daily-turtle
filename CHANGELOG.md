@@ -1,3 +1,9 @@
+# [1.4.0](https://github.com/JuFroment/daily-turtle/compare/v1.3.0...v1.4.0) (2027-01-01)
+
+### Features
+
+- add Sentry error tracking for production ([#154](https://github.com/JuFroment/daily-turtle/issues/154)) ([#179](https://github.com/JuFroment/daily-turtle/issues/179)) ([94c1482](https://github.com/JuFroment/daily-turtle/commit/94c14821dde07f251f7caeb767b84973df4c9334))
+
 # [1.3.0](https://github.com/JuFroment/daily-turtle/compare/v1.2.1...v1.3.0) (2027-01-01)
 
 ### Features
