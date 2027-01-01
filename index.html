@@ -27,6 +27,15 @@
         <p id="todayLabel" class="muted"></p>
       </div>
       <div class="hero-actions">
+        <button
+          id="settingsBtn"
+          class="text-btn"
+          type="button"
+          aria-label="Paramètres"
+          title="Paramètres"
+        >
+          ⚙️
+        </button>
         <button id="installBtn" class="secondary hidden" type="button">
           Installer
         </button>
@@ -311,6 +320,25 @@
           <button value="cancel" class="secondary">Annuler</button>
           <button value="default">Enregistrer</button>
         </menu>
+      </form>
+    </dialog>
+    <dialog id="settingsDialog">
+      <form method="dialog">
+        <div class="row between">
+          <h2>Paramètres</h2>
+          <button value="default" class="text-btn" aria-label="Fermer">
+            Fermer
+          </button>
+        </div>
+
+        <label class="row">
+          <input type="checkbox" id="decisionTreeToggle" />
+          Arbre décisionnel
+        </label>
+        <label class="row">
+          <input type="checkbox" id="routineToggle" />
+          Routine
+        </label>
       </form>
     </dialog>
 
