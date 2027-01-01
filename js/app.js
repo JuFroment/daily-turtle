@@ -88,6 +88,10 @@ const defaultState = {
   ],
 
   questSort: {},
+  settings: {
+    decisionTreeEnabled: false,
+    routineEnabled: false,
+  },
 };
 
 const TITLE_TO_CATEGORY = {
@@ -168,6 +172,10 @@ function normalizeState(saved) {
     backlog: saved.backlog || [],
     questSort: saved.questSort || {},
     toolbox: migrateTableCells(migrateBacklogToToolbox(saved)),
+    settings: {
+      ...structuredClone(defaultState.settings),
+      ...(saved.settings || {}),
+    },
   };
 }
 
@@ -1281,6 +1289,26 @@ document.querySelector("#profileForm").addEventListener("submit", (event) => {
 
   document.querySelector("#profileDialog").close();
   render();
+});
+
+document.querySelector("#settingsBtn").addEventListener("click", () => {
+  document.querySelector("#decisionTreeToggle").checked =
+    state.settings.decisionTreeEnabled;
+  document.querySelector("#routineToggle").checked =
+    state.settings.routineEnabled;
+  document.querySelector("#settingsDialog").showModal();
+});
+
+document
+  .querySelector("#decisionTreeToggle")
+  .addEventListener("change", (event) => {
+    state.settings.decisionTreeEnabled = event.target.checked;
+    saveState();
+  });
+
+document.querySelector("#routineToggle").addEventListener("change", (event) => {
+  state.settings.routineEnabled = event.target.checked;
+  saveState();
 });
 
 document.querySelector("#saveNoteBtn").addEventListener("click", () => {
